@@ -2,7 +2,6 @@
 __pycache__/
 .ipynb_checkpoints/
 data/*.csv
-papers/pdf/
 *.aux
 *.log
 !data/payments.csv.gz

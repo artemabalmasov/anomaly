@@ -270,13 +270,13 @@ Isolation forests remain, in 2026, the most practical first-line unsupervised de
 
 [10] *Robust Isolation Forest using Soft Sparse Random Projection (RiForest).* International Journal of Machine Learning and Cybernetics, 2026.
 
-[11] *RIFT: Relative Isolation From Trees.* arXiv:2610.12244, 2026 (preprint).
+[11] M. D. Szalai, G. Horváth. *RIFT: Relative Isolation From Trees for Anomaly Detection.* arXiv:2610.12244, 2026.
 
 [12] Z. Li, Y. Zhao, X. Hu, N. Botta, C. Ionescu, G. H. Chen. *ECOD: Unsupervised Outlier Detection Using Empirical Cumulative Distribution Functions.* IEEE TKDE 2022. arXiv:2201.00382.
 
 [13] S. Han, X. Hu, H. Huang, M. Jiang, Y. Zhao. *ADBench: Anomaly Detection Benchmark.* NeurIPS 2022. arXiv:2206.09426.
 
-[14] V. Livernoche et al. *On Diffusion Modeling for Anomaly Detection.* ICLR 2024.
+[14] V. Livernoche et al. *On Diffusion Modeling for Anomaly Detection.* ICLR 2024. arXiv:2305.18593.
 
 [15] J. Yin et al. *MCM: Masked Cell Modeling for Anomaly Detection in Tabular Data.* ICLR 2024.
 
@@ -288,4 +288,4 @@ Isolation forests remain, in 2026, the most practical first-line unsupervised de
 
 [19] S. Chen, Z. Qian, W. Siu, X. Hu, J. Li, S. Li, et al. *PyOD 2: A Python Library for Outlier Detection with LLM-powered Model Selection.* arXiv:2412.12154, 2024.
 
-[20] E. Altman, J. Blanuša, L. von Niederhäusern, B. Egressy, A. Anghel, K. Atasu. *Realistic Synthetic Financial Transactions for Anti-Money Laundering Models.* NeurIPS 2023 (Datasets & Benchmarks).
+[20] E. Altman, J. Blanuša, L. von Niederhäusern, B. Egressy, A. Anghel, K. Atasu. *Realistic Synthetic Financial Transactions for Anti-Money Laundering Models.* NeurIPS 2023 (Datasets & Benchmarks). arXiv:2306.16424.
