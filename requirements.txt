@@ -1,0 +1,10 @@
+numpy>=2.0
+pandas>=2.2
+scikit-learn>=1.5
+matplotlib>=3.8
+seaborn>=0.13
+isotree>=0.6
+pyod>=2.0
+torch>=2.2        # Deep Isolation Forest (CPU wheel is sufficient)
+jupyter
+nbformat

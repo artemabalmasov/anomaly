@@ -1,0 +1,16 @@
+,0
+new_device,-0.0679
+new_country,-0.0603
+log_sum_usd_24h,-0.0285
+is_night_local,-0.0029
+receiver_risk,-0.0024
+log_amount_usd,0.0004
+fx_deviation,0.0035
+amount_z_cust,0.0128
+hour_dev_cust,0.0205
+currency_mismatch,0.025
+new_beneficiary,0.0323
+near_threshold_48h,0.042
+distinct_benef_24h,0.0832
+txn_count_24h,0.095
+txn_count_1h,0.117

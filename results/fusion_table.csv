@@ -1,0 +1,5 @@
+model,roc_auc,avg_precision,event_recall_row_alerts,event_recall_case_alerts
+Extended IF,0.982,0.736,0.613,0.721
+Extended IF (pruned),0.981,0.804,0.567,0.613
+Mean-rank EIF+DIF+ECOD (pruned),0.983,0.791,0.662,0.777
+Max-rank EIF+DIF (pruned),0.978,0.598,0.699,0.842

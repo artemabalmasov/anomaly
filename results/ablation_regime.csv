@@ -1,0 +1,4 @@
+,mean,std
+raw columns,0.0225,0.0003
+causal features (transductive),0.6982,0.0186
+causal features (fit on burn-in),0.6739,0.0204

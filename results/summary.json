@@ -1,0 +1,374 @@
+{
+  "n_transactions": 116302,
+  "n_eval": 87781,
+  "n_customers": 5000,
+  "prevalence_eval": 0.019377769676809334,
+  "n_events": 454,
+  "rows_by_type": {
+    "account_takeover": 65,
+    "amount_spike": 65,
+    "currency_mismatch": 64,
+    "fx_manipulation": 65,
+    "high_risk_corridor": 65,
+    "normal": 86080,
+    "structuring": 401,
+    "velocity_burst": 976
+  },
+  "events_by_type": {
+    "account_takeover": 65,
+    "amount_spike": 65,
+    "currency_mismatch": 64,
+    "fx_manipulation": 65,
+    "high_risk_corridor": 65,
+    "normal": 0,
+    "structuring": 65,
+    "velocity_burst": 65
+  },
+  "metrics_mean": {
+    "iForest": {
+      "fit_score_s": 2.6291,
+      "roc_auc": 0.9757,
+      "avg_precision": 0.6982,
+      "r_precision": 0.6238,
+      "precision_at_budget": 0.6167,
+      "recall_at_budget": 0.6367
+    },
+    "Extended IF": {
+      "fit_score_s": 0.9169,
+      "roc_auc": 0.9821,
+      "avg_precision": 0.7367,
+      "r_precision": 0.6612,
+      "precision_at_budget": 0.6519,
+      "recall_at_budget": 0.6729
+    },
+    "SCiForest": {
+      "fit_score_s": 1.1427,
+      "roc_auc": 0.9634,
+      "avg_precision": 0.3714,
+      "r_precision": 0.4178,
+      "precision_at_budget": 0.4129,
+      "recall_at_budget": 0.4262
+    },
+    "Fair-Cut Forest": {
+      "fit_score_s": 0.5078,
+      "roc_auc": 0.9501,
+      "avg_precision": 0.7141,
+      "r_precision": 0.6788,
+      "precision_at_budget": 0.6667,
+      "recall_at_budget": 0.6882
+    },
+    "IF density": {
+      "fit_score_s": 0.3527,
+      "roc_auc": 0.9722,
+      "avg_precision": 0.7427,
+      "r_precision": 0.6514,
+      "precision_at_budget": 0.6391,
+      "recall_at_budget": 0.6598
+    },
+    "Deep IF": {
+      "fit_score_s": 227.2731,
+      "roc_auc": 0.957,
+      "avg_precision": 0.2793,
+      "r_precision": 0.2534,
+      "precision_at_budget": 0.2527,
+      "recall_at_budget": 0.2608
+    },
+    "ECOD": {
+      "fit_score_s": 1.04,
+      "roc_auc": 0.971,
+      "avg_precision": 0.6458,
+      "r_precision": 0.629,
+      "precision_at_budget": 0.6202,
+      "recall_at_budget": 0.6402
+    }
+  },
+  "metrics_std": {
+    "iForest": {
+      "fit_score_s": 0.1095,
+      "roc_auc": 0.0005,
+      "avg_precision": 0.0227,
+      "r_precision": 0.0056,
+      "precision_at_budget": 0.0055,
+      "recall_at_budget": 0.0057
+    },
+    "Extended IF": {
+      "fit_score_s": 0.0185,
+      "roc_auc": 0.0001,
+      "avg_precision": 0.0006,
+      "r_precision": 0.0012,
+      "precision_at_budget": 0.0014,
+      "recall_at_budget": 0.0015
+    },
+    "SCiForest": {
+      "fit_score_s": 0.0277,
+      "roc_auc": 0.0,
+      "avg_precision": 0.0009,
+      "r_precision": 0.0012,
+      "precision_at_budget": 0.0025,
+      "recall_at_budget": 0.0026
+    },
+    "Fair-Cut Forest": {
+      "fit_score_s": 0.0098,
+      "roc_auc": 0.0001,
+      "avg_precision": 0.0004,
+      "r_precision": 0.0003,
+      "precision_at_budget": 0.0003,
+      "recall_at_budget": 0.0003
+    },
+    "IF density": {
+      "fit_score_s": 0.0162,
+      "roc_auc": 0.0,
+      "avg_precision": 0.0004,
+      "r_precision": 0.001,
+      "precision_at_budget": 0.0009,
+      "recall_at_budget": 0.0009
+    },
+    "Deep IF": {
+      "fit_score_s": 2.6228,
+      "roc_auc": 0.0015,
+      "avg_precision": 0.0297,
+      "r_precision": 0.0635,
+      "precision_at_budget": 0.0603,
+      "recall_at_budget": 0.0623
+    },
+    "ECOD": {
+      "fit_score_s": NaN,
+      "roc_auc": NaN,
+      "avg_precision": NaN,
+      "r_precision": NaN,
+      "precision_at_budget": NaN,
+      "recall_at_budget": NaN
+    }
+  },
+  "ablation": {
+    "raw columns": {
+      "mean": 0.0225,
+      "std": 0.0003
+    },
+    "causal features (transductive)": {
+      "mean": 0.6982,
+      "std": 0.0186
+    },
+    "causal features (fit on burn-in)": {
+      "mean": 0.6739,
+      "std": 0.0204
+    }
+  },
+  "lofo": {
+    "new_device": -0.0679,
+    "new_country": -0.0603,
+    "log_sum_usd_24h": -0.0285,
+    "is_night_local": -0.0029,
+    "receiver_risk": -0.0024,
+    "log_amount_usd": 0.0004,
+    "fx_deviation": 0.0035,
+    "amount_z_cust": 0.0128,
+    "hour_dev_cust": 0.0205,
+    "currency_mismatch": 0.025,
+    "new_beneficiary": 0.0323,
+    "near_threshold_48h": 0.042,
+    "distinct_benef_24h": 0.0832,
+    "txn_count_24h": 0.095,
+    "txn_count_1h": 0.117
+  },
+  "hyperparams": {
+    "25": {
+      "32": 0.6083,
+      "64": 0.6937,
+      "128": 0.6459,
+      "256": 0.6435,
+      "512": 0.6765,
+      "2048": 0.644,
+      "8192": 0.6275
+    },
+    "100": {
+      "32": 0.6383,
+      "64": 0.6773,
+      "128": 0.6996,
+      "256": 0.6458,
+      "512": 0.6628,
+      "2048": 0.6875,
+      "8192": 0.6441
+    },
+    "300": {
+      "32": 0.6508,
+      "64": 0.7132,
+      "128": 0.7133,
+      "256": 0.6982,
+      "512": 0.7061,
+      "2048": 0.7072,
+      "8192": 0.6635
+    }
+  },
+  "recall_rows": {
+    "iForest": {
+      "amount_spike": 0.031,
+      "structuring": 0.536,
+      "high_risk_corridor": 0.323,
+      "account_takeover": 1.0,
+      "velocity_burst": 0.784,
+      "fx_manipulation": 0.123,
+      "currency_mismatch": 0.0
+    },
+    "Extended IF": {
+      "amount_spike": 0.031,
+      "structuring": 0.616,
+      "high_risk_corridor": 0.477,
+      "account_takeover": 1.0,
+      "velocity_burst": 0.763,
+      "fx_manipulation": 0.785,
+      "currency_mismatch": 0.016
+    },
+    "SCiForest": {
+      "amount_spike": 0.046,
+      "structuring": 0.297,
+      "high_risk_corridor": 1.0,
+      "account_takeover": 1.0,
+      "velocity_burst": 0.474,
+      "fx_manipulation": 0.092,
+      "currency_mismatch": 0.031
+    },
+    "Fair-Cut Forest": {
+      "amount_spike": 0.015,
+      "structuring": 0.616,
+      "high_risk_corridor": 0.108,
+      "account_takeover": 0.985,
+      "velocity_burst": 0.872,
+      "fx_manipulation": 0.0,
+      "currency_mismatch": 0.0
+    },
+    "IF density": {
+      "amount_spike": 0.015,
+      "structuring": 0.599,
+      "high_risk_corridor": 0.154,
+      "account_takeover": 1.0,
+      "velocity_burst": 0.826,
+      "fx_manipulation": 0.031,
+      "currency_mismatch": 0.0
+    },
+    "Deep IF": {
+      "amount_spike": 0.0,
+      "structuring": 0.279,
+      "high_risk_corridor": 0.062,
+      "account_takeover": 0.877,
+      "velocity_burst": 0.025,
+      "fx_manipulation": 0.938,
+      "currency_mismatch": 1.0
+    },
+    "ECOD": {
+      "amount_spike": 0.031,
+      "structuring": 0.556,
+      "high_risk_corridor": 0.415,
+      "account_takeover": 1.0,
+      "velocity_burst": 0.775,
+      "fx_manipulation": 0.231,
+      "currency_mismatch": 0.016
+    }
+  },
+  "recall_events": {
+    "iForest": {
+      "amount_spike": 0.031,
+      "structuring": 0.969,
+      "high_risk_corridor": 0.323,
+      "account_takeover": 1.0,
+      "velocity_burst": 1.0,
+      "fx_manipulation": 0.123,
+      "currency_mismatch": 0.0
+    },
+    "Extended IF": {
+      "amount_spike": 0.031,
+      "structuring": 0.985,
+      "high_risk_corridor": 0.477,
+      "account_takeover": 1.0,
+      "velocity_burst": 1.0,
+      "fx_manipulation": 0.785,
+      "currency_mismatch": 0.016
+    },
+    "SCiForest": {
+      "amount_spike": 0.046,
+      "structuring": 0.877,
+      "high_risk_corridor": 1.0,
+      "account_takeover": 1.0,
+      "velocity_burst": 0.954,
+      "fx_manipulation": 0.092,
+      "currency_mismatch": 0.031
+    },
+    "Fair-Cut Forest": {
+      "amount_spike": 0.015,
+      "structuring": 0.954,
+      "high_risk_corridor": 0.108,
+      "account_takeover": 0.985,
+      "velocity_burst": 1.0,
+      "fx_manipulation": 0.0,
+      "currency_mismatch": 0.0
+    },
+    "IF density": {
+      "amount_spike": 0.015,
+      "structuring": 0.985,
+      "high_risk_corridor": 0.154,
+      "account_takeover": 1.0,
+      "velocity_burst": 1.0,
+      "fx_manipulation": 0.031,
+      "currency_mismatch": 0.0
+    },
+    "Deep IF": {
+      "amount_spike": 0.0,
+      "structuring": 0.862,
+      "high_risk_corridor": 0.062,
+      "account_takeover": 0.877,
+      "velocity_burst": 0.2,
+      "fx_manipulation": 0.938,
+      "currency_mismatch": 1.0
+    },
+    "ECOD": {
+      "amount_spike": 0.031,
+      "structuring": 0.985,
+      "high_risk_corridor": 0.415,
+      "account_takeover": 1.0,
+      "velocity_burst": 1.0,
+      "fx_manipulation": 0.231,
+      "currency_mismatch": 0.016
+    }
+  },
+  "fp_rate_alerts": 0.3868945868945869,
+  "fp_top_reason": {
+    "new_device": 401,
+    "new_country": 109,
+    "txn_count_24h": 43,
+    "near_threshold_48h": 39,
+    "is_night_local": 35,
+    "txn_count_1h": 24,
+    "new_beneficiary": 15,
+    "distinct_benef_24h": 5,
+    "currency_mismatch": 3,
+    "fx_deviation": 3,
+    "hour_dev_cust": 1,
+    "amount_z_cust": 1
+  },
+  "fusion": {
+    "Extended IF": {
+      "roc_auc": 0.982,
+      "avg_precision": 0.736,
+      "event_recall_row_alerts": 0.613,
+      "event_recall_case_alerts": 0.721
+    },
+    "Extended IF (pruned)": {
+      "roc_auc": 0.981,
+      "avg_precision": 0.804,
+      "event_recall_row_alerts": 0.567,
+      "event_recall_case_alerts": 0.613
+    },
+    "Mean-rank EIF+DIF+ECOD (pruned)": {
+      "roc_auc": 0.983,
+      "avg_precision": 0.791,
+      "event_recall_row_alerts": 0.662,
+      "event_recall_case_alerts": 0.777
+    },
+    "Max-rank EIF+DIF (pruned)": {
+      "roc_auc": 0.978,
+      "avg_precision": 0.598,
+      "event_recall_row_alerts": 0.699,
+      "event_recall_case_alerts": 0.842
+    }
+  }
+}

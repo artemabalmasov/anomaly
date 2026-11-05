@@ -1,0 +1,8 @@
+,amount_spike,structuring,high_risk_corridor,account_takeover,velocity_burst,fx_manipulation,currency_mismatch
+iForest,0.031,0.969,0.323,1.0,1.0,0.123,0.0
+Extended IF,0.031,0.985,0.477,1.0,1.0,0.785,0.016
+SCiForest,0.046,0.877,1.0,1.0,0.954,0.092,0.031
+Fair-Cut Forest,0.015,0.954,0.108,0.985,1.0,0.0,0.0
+IF density,0.015,0.985,0.154,1.0,1.0,0.031,0.0
+Deep IF,0.0,0.862,0.062,0.877,0.2,0.938,1.0
+ECOD,0.031,0.985,0.415,1.0,1.0,0.231,0.016

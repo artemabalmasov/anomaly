@@ -1,0 +1,9 @@
+,,amount_spike,structuring,high_risk_corridor,account_takeover,velocity_burst,fx_manipulation,currency_mismatch
+Extended IF,row alerts,0.031,0.985,0.477,1.0,1.0,0.785,0.016
+Extended IF,case alerts,0.077,1.0,1.0,1.0,1.0,0.923,0.047
+Extended IF (pruned),row alerts,0.0,1.0,0.062,0.985,1.0,0.908,0.016
+Extended IF (pruned),case alerts,0.062,1.0,0.2,1.0,1.0,0.938,0.094
+Mean-rank EIF+DIF+ECOD (pruned),row alerts,0.031,1.0,0.6,1.0,1.0,0.892,0.109
+Mean-rank EIF+DIF+ECOD (pruned),case alerts,0.123,1.0,1.0,1.0,1.0,0.938,0.375
+Max-rank EIF+DIF (pruned),row alerts,0.0,0.985,0.108,0.892,1.0,0.938,0.969
+Max-rank EIF+DIF (pruned),case alerts,0.015,1.0,0.938,1.0,1.0,0.938,1.0
