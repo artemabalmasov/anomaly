@@ -1,6 +1,6 @@
 PY := .venv/bin/python
 
-.PHONY: data notebook pdf papers all
+.PHONY: data notebook pdf papers all course test
 data:
 	$(PY) src/payments_gen.py --out data/payments.csv
 notebook:
@@ -15,3 +15,10 @@ whitepaper.pdf: whitepaper.md figures/*.png
 papers:
 	./scripts/download_papers.sh
 all: notebook pdf
+course:
+	$(PY) scripts/build_course.py
+	for nb in course/notebooks/m*.ipynb; do \
+	  .venv/bin/jupyter nbconvert --to notebook --execute --inplace --ExecutePreprocessor.timeout=1800 $$nb || exit 1; \
+	done
+test:
+	$(PY) tests/test_course.py
